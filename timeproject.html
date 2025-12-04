@@ -1,0 +1,73 @@
+<html>
+
+<head>
+
+
+    <style>
+
+
+h1{
+    color:aqua;
+    background-color: brown;
+    text-align: center;
+
+}
+button{
+    color: darkblue;
+    border-radius:40%;
+    background-color: blueviolet;
+}
+body{
+    background-color: deepskyblue;
+    text-align: center;
+}
+
+    </style>
+    <script src="https://aframe.io/releases/1.6.0/aframe.min.js"></script>
+</head>
+
+
+<body>
+    <h1>time based greeting</h1>
+    <p>click the button to get time based greeting</p>
+<button onclick="myfunction()">click me</button>
+        
+<p id="hour"></p>
+<p id="greet"></p>
+
+
+ <script>
+
+function myfunction(){
+    var greeting
+    var time = new Date().getHours();
+    if (time<12){
+        greeting="good morning"
+
+    }
+
+
+    else if (time<16){
+        greeting="good afternoon"
+    }
+
+    else if (time < 20) {
+        greeting = "good evening"
+    }
+    else if (time < 23) {
+        greeting = "good night"
+    }
+    document.getElementById("hour").innerHTML = "Current Hour is :" + time;
+    document.getElementById("greet").innerHTML = greeting;
+
+
+
+}
+
+
+
+ </script>
+
+</body>
+
+</html>
